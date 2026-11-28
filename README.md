@@ -36,6 +36,9 @@ device. No ads. Every page is also available in Vietnamese at [z2pl.com/vn/](htt
 - [How to put a payment QR code on your product label](https://z2pl.com/guides/payment-qr-on-label/)
 - [How to make an Excel file smaller to send by email or chat](https://z2pl.com/guides/make-excel-file-smaller/)
 - [How to make a PDF smaller without breaking labels and barcodes](https://z2pl.com/guides/compress-pdf-labels/)
+- [How to calculate a carton box blank size and weight](https://z2pl.com/guides/carton-box-blank-size/)
+- [How to price a carton box and send a quotation](https://z2pl.com/guides/carton-box-quotation/)
+- [How many boxes fit on a pallet, and how high can you stack them?](https://z2pl.com/guides/boxes-per-pallet/)
 
 ## Free and paid
 
